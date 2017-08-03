@@ -1,0 +1,3 @@
+# ECON-CLUSTER WIKI
+
+* SGE pointers
