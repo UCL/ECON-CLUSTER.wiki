@@ -1,3 +1,3 @@
 # ECON-CLUSTER WIKI
 
-* SGE pointers
+* [SGE tips](SGE pointers)
