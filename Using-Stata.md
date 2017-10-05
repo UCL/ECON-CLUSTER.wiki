@@ -10,7 +10,7 @@ To use Stata, follow the following steps:
     * username and password for jake are for the CS cluster. These may be different from those for server farm.
 
 4. Make sure Stata module is loaded.
-* See [Getting started with modules](https://www.github.com/UCL/ECON-CLUSTER/wiki/Getting-started-with-modules)
+    * See [Getting started with modules](https://www.github.com/UCL/ECON-CLUSTER/wiki/Getting-started-with-modules)
 5. Start Stata
 
     xstata-mp
