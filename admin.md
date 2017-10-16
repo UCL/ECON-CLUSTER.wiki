@@ -1,0 +1,1 @@
+* [Software licenses](https://github.com/UCL/ECON-CLUSTER/wiki/Software-licenses)
