@@ -18,4 +18,4 @@
       call e04wff('System information yes',iw,rw,ifail)
 
 
-Back to [NAG](https://github.com/UCL/wiki/NAG)
+Back to [NAG](https://github.com/UCL/ECON-CLUSTER/wiki/NAG)
