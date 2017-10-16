@@ -14,8 +14,8 @@
 * To check memory allocation:
 
 
-    ifail = 0
-    Call e04wff('System information yes',iw,rw,ifail)
+      ifail = 0
+      call e04wff('System information yes',iw,rw,ifail)
 
 
 Back to [NAG](https://github.com/UCL/wiki/NAG)
