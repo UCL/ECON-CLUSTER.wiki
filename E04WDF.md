@@ -4,10 +4,10 @@
     3. Solution: increase `rw(501)` as follows:
 
 
-    ifail = -1
-    call E04WCF(IW,LENIW,RW,LENRW,ifail)
-    rw(501) = 10.0_nag_wp
-    call E04WDF(...)
+      ifail = -1
+      call E04WCF(IW,LENIW,RW,LENRW,ifail)
+      rw(501) = 10.0_nag_wp
+      call E04WDF(...)
 
 
 * That increases the allocation by a factor of 10.0
