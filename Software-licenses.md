@@ -10,7 +10,7 @@ To update the license:
 4. Get license key from Artelys.
 5. Send key to CS support and ask them to copy to correct location on server.
 
-# NAG
+# NAG  (expires July 31, 2019)
 
 The NAG license simply requires a license file "license.lic" to be copied to the location:
 
