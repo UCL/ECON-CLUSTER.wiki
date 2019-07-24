@@ -1,6 +1,7 @@
 # Knitro
 
 The Knitro license is managed by the CS license manager located at
+
     lva1.cs.ucl.ac.uk:8349
 
 To update the license:
@@ -15,7 +16,8 @@ To update the license:
 The NAG license simply requires a license file "license.lic" to be copied to the location:
 
 
-/share/apps/econ/licenses/nag/license.lic
+       /share/apps/econ/licenses/nag/license.lic
+
 
 To obtain the license file, contact Brian Alston at UCL (b.alston@ucl.ac.uk) or Robert Silk (r.silk@ucl.ac.uk)
 and ask them to send file to CS IT admin. Currently, Ed Martin (e.martin@cs.ucl.ac.uk)
