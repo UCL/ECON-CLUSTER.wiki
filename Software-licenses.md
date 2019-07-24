@@ -10,4 +10,18 @@ To update the license:
 4. Get license key from Artelys.
 5. Send key to CS support and ask them to copy to correct location on server.
 
+# NAG
+
+The NAG license simply requires a license file "license.lic" to be copied to the location:
+
+
+/share/apps/econ/licenses/nag/license.lic
+
+To obtain the license file, contact Brian Alston at UCL (b.alston@ucl.ac.uk) or Robert Silk (r.silk@ucl.ac.uk)
+and ask them to send file to CS IT admin. Currently, Ed Martin (e.martin@cs.ucl.ac.uk)
+
+
+
+
+
     
