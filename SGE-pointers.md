@@ -6,6 +6,11 @@
 
          -l hostname="fry*|burns*|zeppo*|cheech*|larry*|matthau*"
 
+* To check memory usage
+
+          qstat -j <jobid> |  grep mem
+
+
 
 
 
