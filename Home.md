@@ -8,4 +8,4 @@
 * [Cluster admin](https://github.com/UCL/ECON-CLUSTER/wiki/admin)
 
 # Myriad
-* 
+* [Myriad FAQ](https://github.com/UCL/ECON-CLUSTER/wiki/Myriad-FAQ)
