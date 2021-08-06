@@ -1,1 +1,1 @@
-* [Stata on Myriad](XXX)
+* [Stata on Myriad](https://github.com/UCL/ECON-CLUSTER/wiki/Stata-on-Myriad)
