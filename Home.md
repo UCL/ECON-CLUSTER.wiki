@@ -9,3 +9,6 @@
 
 # Myriad
 * [Myriad FAQ](https://github.com/UCL/ECON-CLUSTER/wiki/Myriad-FAQ)
+
+# Unix
+* [Unix](https://github.com/UCL/ECON-CLUSTER/wiki/Unix)
